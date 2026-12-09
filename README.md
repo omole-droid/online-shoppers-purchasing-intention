@@ -8,7 +8,7 @@ purchase, using the [UCI Online Shoppers Purchasing Intention dataset](https://a
 
 - Exploratory analysis of purchase rate by month, visitor type, day type (weekend vs
   weekday), plus a multicollinearity heatmap and univariate outlier checks
-- Three model families — Logistic Regression, Decision Tree, Random Forest — each
+- Three model families (Logistic Regression, Decision Tree, Random Forest), each
   tuned via grid search and cross-validation, with and without SMOTE oversampling
   for the minority (purchase) class
 - Feature selection via RFECV (recursive feature elimination with cross-validation)
